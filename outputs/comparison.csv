@@ -1,0 +1,7 @@
+Algorithm,Representation,ARI,NMI,Silhouette,Purity,Converged,Iterations
+K-Means,Raw pixels,0.3818,0.5216,0.146,0.5763,,
+K-Means,PCA 2D,0.291,0.4297,0.4045,0.4386,,
+K-Means,Autoencoder 2D,0.3064,0.4894,0.3769,0.4838,,
+GMM,Raw pixels,0.376775,0.531941,0.117897,0.54,True,37
+GMM,PCA 2D,0.29931,0.447973,0.367113,0.433625,True,14
+GMM,Autoencoder 2D,0.309916,0.504135,0.358143,0.485875,True,15
