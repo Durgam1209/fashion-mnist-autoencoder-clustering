@@ -6,17 +6,17 @@ PyTorch Autoencoder and classical clustering algorithms on Fashion-MNIST.
 ## Project workflow
 
 ```mermaid
-flowchart LR
-    A["Fashion-MNIST<br/>28 x 28 grayscale images"] --> B["Train autoencoder<br/>reconstruction loss"]
-    A --> C["Flatten raw pixels"]
-    B --> D["Extract latent vectors"]
-    C --> E["PCA to 2D"]
+flowchart TD
+    A["Fashion-MNIST images<br/>28 x 28 grayscale"] --> B["Train autoencoder<br/>reconstruction loss"]
+    B --> C["Extract latent vectors"]
+    A --> D["Flatten raw pixels"]
+    D --> E["PCA to 2D"]
     C --> F["Compare representations"]
     D --> F
     E --> F
-    F --> G["K-Means and diagonal GMM"]
-    G --> H["ARI, NMI, silhouette, purity"]
-    G --> I["Cluster and latent-space plots"]
+    F --> G["Run K-Means and diagonal GMM"]
+    G --> H["Report ARI, NMI, silhouette, purity"]
+    G --> I["Plot latent space and clusters"]
 ```
 
 The autoencoder and clustering algorithms are trained without class labels.
